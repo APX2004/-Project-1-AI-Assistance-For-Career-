@@ -1,0 +1,670 @@
+{
+    "Artificial Intelligence Engineer": {
+      "about": "AI Engineers build, test, and deploy intelligent models and systems that learn from data.",
+      "future": "Expected growth over 40% in the next decade with AI embedded in every sector.",
+      "why": "Core creators of automation and intelligent solutions — very high demand.",
+      "salary": "Average salary: $100K–$180K (₹10L–₹45L in India).",
+      "growth_path": [
+        "AI Architect or Research Scientist roles",
+        "Lead AI innovation teams",
+        "Focus on AGI and future AI ethics"
+      ],
+      "skills": [
+        "python",
+        "numpy",
+        "pandas",
+        "matplotlib",
+        "statistics & probability",
+        "mini projects with datasets",
+        "supervised & unsupervised ml",
+        "real datasets",
+        "titanic",
+        "iris",
+        "scikit-learn"
+      ],
+      "companies": "Google, NVIDIA, Microsoft, OpenAI, Tesla, Meta, Amazon.",
+      "positions": "AI Engineer, Deep Learning Engineer, AI Developer, AI Architect.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn Python, NumPy, Pandas, Matplotlib", "Understand statistics & probability", "Work on mini projects with datasets"]},
+        {"stage": "🧩 Intermediate", "items": ["Study supervised & unsupervised ML", "Work on real datasets like Titanic, Iris", "Learn scikit-learn"]},
+        {"stage": "🚀 Advanced", "items": ["Deep learning (CNN, RNN, LSTM)", "Frameworks: TensorFlow, PyTorch", "Implement complete ML pipelines"]},
+        {"stage": "🏆 Expert", "items": ["Specialize in NLP, Vision, or RL", "Optimize models and MLOps", "Publish research or open-source projects"]}
+      ]
+    },
+    "Machine Learning Engineer": {
+      "about": "ML Engineers design and implement the software that runs machine learning models in production.",
+      "future": "High growth as companies move from *data science* (research) to *ML engineering* (production).",
+      "why": "Connects data science and software engineering to create real-world AI products.",
+      "salary": "Average salary: $100K–$170K (₹10L–₹40L in India).",
+      "growth_path": [
+        "Staff/Principal ML Engineer",
+        "MLOps Architect",
+        "Lead AI infrastructure teams"
+      ],
+      "skills": [
+        "python",
+        "software engineering",
+        "ml algorithms",
+        "scikit-learn",
+        "git",
+        "linux",
+        "ml frameworks",
+        "tensorflow",
+        "pytorch",
+        "data processing pipelines",
+        "pandas",
+        "spark",
+        "apis",
+        "fastapi",
+        "flask"
+      ],
+      "companies": "Google, Amazon, Meta, Netflix, Spotify, Stripe.",
+      "positions": "ML Engineer, ML Specialist, AI Platform Engineer.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Strong Python & Software Engineering", "Understand ML algorithms (Scikit-learn)", "Learn Git and basic Linux"]},
+        {"stage": "🧩 Intermediate", "items": ["Learn ML frameworks (TensorFlow, PyTorch)", "Data processing pipelines (Pandas, Spark)", "Build and serve models with APIs (FastAPI, Flask)"]},
+        {"stage": "🚀 Advanced", "items": ["MLOps tools (Docker, Kubernetes, MLflow)", "Cloud platforms (AWS, GCP, Azure)", "CI/CD for ML models"]},
+        {"stage": "🏆 Expert", "items": ["Optimize models for performance (latency, throughput)", "Distributed training", "Build and maintain ML platforms"]}
+      ]
+    },
+    "Data Scientist": {
+      "about": "Data Scientists analyze and model data to extract actionable insights and drive business decisions.",
+      "future": "Continued high demand across healthcare, finance, and e-commerce for data-driven decisions.",
+      "why": "Central role in decision-making, innovation, and AI development.",
+      "salary": "Average salary: $90K–$160K (₹8L–₹35L in India).",
+      "growth_path": [
+        "Lead analytics teams",
+        "AI consultant or Chief Data Officer"
+      ],
+      "skills": [
+        "python",
+        "sql",
+        "excel",
+        "stats & probability",
+        "basic data cleaning",
+        "eda (exploratory data analysis)",
+        "pandas",
+        "seaborn",
+        "matplotlib",
+        "small analysis projects"
+      ],
+      "companies": "IBM, Amazon, Accenture, Deloitte, TCS, Google, LinkedIn.",
+      "positions": "Data Scientist, ML Specialist, Data Analyst, Researcher.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn Python, SQL, Excel", "Understand stats & probability", "Work on basic data cleaning"]},
+        {"stage": "🧩 Intermediate", "items": ["EDA (Exploratory Data Analysis)", "Use Pandas, Seaborn, Matplotlib", "Work on small analysis projects"]},
+        {"stage": "🚀 Advanced", "items": ["Learn ML algorithms", "Feature engineering & model validation", "Kaggle competitions"]},
+        {"stage": "🏆 Expert", "items": ["Big Data tools (Spark, Hadoop)", "Deploy models on cloud", "Create interactive dashboards"]}
+      ]
+    },
+    "DevOps Engineer": {
+      "about": "Manages the deployment, monitoring, and scaling of software in production environments (MLOps is a specialty).",
+      "future": "Essential for all tech companies; high demand for reliable, scalable systems.",
+      "why": "Connects development and operations — essential for scaling any software or AI.",
+      "salary": "Average salary: $100K–$160K (₹10L–₹30L in India).",
+      "growth_path": [
+        "Design scalable cloud architecture",
+        "DevOps/Platform Manager"
+      ],
+      "skills": [
+        "python",
+        "go",
+        "git",
+        "linux",
+        "bash",
+        "docker",
+        "kubernetes",
+        "cloud (aws, gcp, azure)"
+      ],
+      "companies": "AWS, Databricks, Azure, Google Cloud, Netflix, Adobe.",
+      "positions": "DevOps Engineer, MLOps Engineer, Site Reliability Engineer (SRE).",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn Python/Go, Git, Linux/Bash"]},
+        {"stage": "🧩 Intermediate", "items": ["Study Docker, Kubernetes", "Learn a major Cloud (AWS, GCP, Azure)"]},
+        {"stage": "🚀 Advanced", "items": ["CI/CD pipelines (Jenkins, GitLab CI)", "Infrastructure as Code (Terraform, Ansible)"]},
+        {"stage": "🏆 Expert", "items": ["System monitoring & observability (Prometheus)", "Networking and security"]}
+      ]
+    },
+    "Robotics Engineer": {
+      "about": "Creates intelligent robots and automation systems integrating AI, mechanics, and electronics.",
+      "future": "Robotics in logistics, healthcare, defense, and space is a major growth area.",
+      "why": "Combines mechanical, electrical, and AI — a challenging, multidisciplinary field.",
+      "salary": "Average salary: $80K–$140K (₹7L–₹25L in India).",
+      "growth_path": [
+        "Develop autonomous drones or vehicles",
+        "Lead robotics R&D"
+      ],
+      "skills": [
+        "c++",
+        "python",
+        "electronics",
+        "mechanics",
+        "kinematics",
+        "sensors",
+        "actuators",
+        "microcontrollers",
+        "arduino",
+        "rpi",
+        "cad software",
+        "solidworks",
+        "autocad"
+      ],
+      "companies": "Boston Dynamics, Tesla, ABB, Fanuc, iRobot, DJI.",
+      "positions": "Robotics Engineer, Mechatronics Developer, AI Roboticist.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn C++, Python, electronics", "Study mechanics and kinematics"]},
+        {"stage": "🧩 Intermediate", "items": ["Sensors, actuators, microcontrollers (Arduino, RPi)", "CAD software (SolidWorks, AutoCAD)"]},
+        {"stage": "🚀 Advanced", "items": ["ROS (Robot Operating System)", "Gazebo simulation", "Control systems theory"]},
+        {"stage": "🏆 Expert", "items": ["AI for robotics (CV, RL)", "Navigation (SLAM)", "Integrate complex systems"]}
+      ]
+    },
+    "Product Manager": {
+      "about": "Leads the strategy, roadmap, and feature definition for a product (e.g., an AI product).",
+      "future": "Explosive growth as companies become more product-led, especially for AI-first products.",
+      "why": "Perfect mix of business, technology, and user experience.",
+      "salary": "Average salary: $110K–$180K (₹15L–₹40L in India).",
+      "growth_path": [
+        "Group PM, Director of Product",
+        "Chief Product Officer"
+      ],
+      "skills": [
+        "product fundamentals",
+        "lifecycle",
+        "agile",
+        "business models",
+        "metrics",
+        "user experience (ux) design",
+        "user research",
+        "user interviews",
+        "specifications (prds)"
+      ],
+      "companies": "Microsoft, Google, OpenAI, Meta, Stripe, Atlassian.",
+      "positions": "Product Manager, AI PM, Product Strategist, ML Product Lead.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn product fundamentals (lifecycle, agile)", "Understand business models and metrics"]},
+        {"stage": "🧩 Intermediate", "items": ["Study user experience (UX) design", "Conduct user research and interviews", "Write specifications (PRDs)"]},
+        {"stage": "🚀 Advanced", "items": ["Collaborate with engineers and designers", "Master prioritization frameworks", "Define a product roadmap"]},
+        {"stage": "🏆 Expert", "items": ["Lead a product line", "Analyze market and competition", "Manage stakeholders", "If AI PM: Understand AI ethics and data strategy"]}
+      ]
+    },
+    "Cybersecurity Analyst": {
+      "about": "Information about what a Cybersecurity Analyst does..",
+      "future": "This field has a strong future outlook..",
+      "why": "It is a high-impact and in-demand role..",
+      "salary": "Average salary: $70K–$130K.",
+      "growth_path": [
+        "Move into management or principal roles",
+        "Start a consultancy"
+      ],
+      "skills": [
+        "foundational concepts",
+        "core tools",
+        "python",
+        "sql",
+        "small projects",
+        "advanced topics",
+        "real-world project",
+        "certification"
+      ],
+      "companies": "Google, Apple, Microsoft, Amazon, Startups.",
+      "positions": "Cybersecurity Analyst, Specialist, Consultant.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn foundational concepts", "Master core tools (e.g., Python, SQL)", "Build small projects"]},
+        {"stage": "🧩 Intermediate", "items": ["Study advanced topics", "Work on a real-world project", "Get a certification"]},
+        {"stage": "🚀 Advanced", "items": ["Specialize in a niche area", "Understand system design and architecture", "Build a complex portfolio"]},
+        {"stage": "🏆 Expert", "items": ["Mentor junior developers", "Lead a team or project", "Contribute to open-source or research"]}
+      ]
+    },
+    "Cloud Architect": {
+      "about": "Information about what a Cloud Architect does..",
+      "future": "This field has a strong future outlook..",
+      "why": "It is a high-impact and in-demand role..",
+      "salary": "Average salary: $70K–$130K.",
+      "growth_path": [
+        "Move into management or principal roles",
+        "Start a consultancy"
+      ],
+      "skills": [
+        "foundational concepts",
+        "core tools",
+        "python",
+        "sql",
+        "small projects",
+        "advanced topics",
+        "real-world project",
+        "certification"
+      ],
+      "companies": "Google, Apple, Microsoft, Amazon, Startups.",
+      "positions": "Cloud Architect, Specialist, Consultant.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn foundational concepts", "Master core tools (e.g., Python, SQL)", "Build small projects"]},
+        {"stage": "🧩 Intermediate", "items": ["Study advanced topics", "Work on a real-world project", "Get a certification"]},
+        {"stage": "🚀 Advanced", "items": ["Specialize in a niche area", "Understand system design and architecture", "Build a complex portfolio"]},
+        {"stage": "🏆 Expert", "items": ["Mentor junior developers", "Lead a team or project", "Contribute to open-source or research"]}
+      ]
+    },
+    "Software Developer": {
+      "about": "Information about what a Software Developer does..",
+      "future": "This field has a strong future outlook..",
+      "why": "It is a high-impact and in-demand role..",
+      "salary": "Average salary: $70K–$130K.",
+      "growth_path": [
+        "Move into management or principal roles",
+        "Start a consultancy"
+      ],
+      "skills": [
+        "foundational concepts",
+        "core tools",
+        "python",
+        "sql",
+        "small projects",
+        "advanced topics",
+        "real-world project",
+        "certification"
+      ],
+      "companies": "Google, Apple, Microsoft, Amazon, Startups.",
+      "positions": "Software Developer, Specialist, Consultant.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn foundational concepts", "Master core tools (e.g., Python, SQL)", "Build small projects"]},
+        {"stage": "🧩 Intermediate", "items": ["Study advanced topics", "Work on a real-world project", "Get a certification"]},
+        {"stage": "🚀 Advanced", "items": ["Specialize in a niche area", "Understand system design and architecture", "Build a complex portfolio"]},
+        {"stage": "🏆 Expert", "items": ["Mentor junior developers", "Lead a team or project", "Contribute to open-source or research"]}
+      ]
+    },
+    "Blockchain Developer": {
+      "about": "Information about what a Blockchain Developer does..",
+      "future": "This field has a strong future outlook..",
+      "why": "It is a high-impact and in-demand role..",
+      "salary": "Average salary: $70K–$130K.",
+      "growth_path": [
+        "Move into management or principal roles",
+        "Start a consultancy"
+      ],
+      "skills": [
+        "foundational concepts",
+        "core tools",
+        "python",
+        "sql",
+        "small projects",
+        "advanced topics",
+        "real-world project",
+        "certification"
+      ],
+      "companies": "Google, Apple, Microsoft, Amazon, Startups.",
+      "positions": "Blockchain Developer, Specialist, Consultant.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn foundational concepts", "Master core tools (e.g., Python, SQL)", "Build small projects"]},
+        {"stage": "🧩 Intermediate", "items": ["Study advanced topics", "Work on a real-world project", "Get a certification"]},
+        {"stage": "🚀 Advanced", "items": ["Specialize in a niche area", "Understand system design and architecture", "Build a complex portfolio"]},
+        {"stage": "🏆 Expert", "items": ["Mentor junior developers", "Lead a team or project", "Contribute to open-source or research"]}
+      ]
+    },
+    "IoT Engineer": {
+      "about": "Information about what a IoT Engineer does..",
+      "future": "This field has a strong future outlook..",
+      "why": "It is a high-impact and in-demand role..",
+      "salary": "Average salary: $70K–$130K.",
+      "growth_path": [
+        "Move into management or principal roles",
+        "Start a consultancy"
+      ],
+      "skills": [
+        "foundational concepts",
+        "core tools",
+        "python",
+        "sql",
+        "small projects",
+        "advanced topics",
+        "real-world project",
+        "certification"
+      ],
+      "companies": "Google, Apple, Microsoft, Amazon, Startups.",
+      "positions": "IoT Engineer, Specialist, Consultant.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn foundational concepts", "Master core tools (e.g., Python, SQL)", "Build small projects"]},
+        {"stage": "🧩 Intermediate", "items": ["Study advanced topics", "Work on a real-world project", "Get a certification"]},
+        {"stage": "🚀 Advanced", "items": ["Specialize in a niche area", "Understand system design and architecture", "Build a complex portfolio"]},
+        {"stage": "🏆 Expert", "items": ["Mentor junior developers", "Lead a team or project", "Contribute to open-source or research"]}
+      ]
+    },
+    "UI/UX Designer": {
+      "about": "Information about what a UI/UX Designer does..",
+      "future": "This field has a strong future outlook..",
+      "why": "It is a high-impact and in-demand role..",
+      "salary": "Average salary: $70K–$130K.",
+      "growth_path": [
+        "Move into management or principal roles",
+        "Start a consultancy"
+      ],
+      "skills": [
+        "foundational concepts",
+        "core tools",
+        "python",
+        "sql",
+        "small projects",
+        "advanced topics",
+        "real-world project",
+        "certification"
+      ],
+      "companies": "Google, Apple, Microsoft, Amazon, Startups.",
+      "positions": "UI/UX Designer, Specialist, Consultant.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn foundational concepts", "Master core tools (e.g., Python, SQL)", "Build small projects"]},
+        {"stage": "🧩 Intermediate", "items": ["Study advanced topics", "Work on a real-world project", "Get a certification"]},
+        {"stage": "🚀 Advanced", "items": ["Specialize in a niche area", "Understand system design and architecture", "Build a complex portfolio"]},
+        {"stage": "🏆 Expert", "items": ["Mentor junior developers", "Lead a team or project", "Contribute to open-source or research"]}
+      ]
+    },
+    "Renewable Energy Engineer": {
+      "about": "Information about what a Renewable Energy Engineer does..",
+      "future": "This field has a strong future outlook..",
+      "why": "It is a high-impact and in-demand role..",
+      "salary": "Average salary: $70K–$130K.",
+      "growth_path": [
+        "Move into management or principal roles",
+        "Start a consultancy"
+      ],
+      "skills": [
+        "foundational concepts",
+        "core tools",
+        "python",
+        "sql",
+        "small projects",
+        "advanced topics",
+        "real-world project",
+        "certification"
+      ],
+      "companies": "Google, Apple, Microsoft, Amazon, Startups.",
+      "positions": "Renewable Energy Engineer, Specialist, Consultant.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn foundational concepts", "Master core tools (e.g., Python, SQL)", "Build small projects"]},
+        {"stage": "🧩 Intermediate", "items": ["Study advanced topics", "Work on a real-world project", "Get a certification"]},
+        {"stage": "🚀 Advanced", "items": ["Specialize in a niche area", "Understand system design and architecture", "Build a complex portfolio"]},
+        {"stage": "🏆 Expert", "items": ["Mentor junior developers", "Lead a team or project", "Contribute to open-source or research"]}
+      ]
+    },
+    "Digital Marketing Specialist": {
+      "about": "Information about what a Digital Marketing Specialist does..",
+      "future": "This field has a strong future outlook..",
+      "why": "It is a high-impact and in-demand role..",
+      "salary": "Average salary: $70K–$130K.",
+      "growth_path": [
+        "Move into management or principal roles",
+        "Start a consultancy"
+      ],
+      "skills": [
+        "foundational concepts",
+        "core tools",
+        "python",
+        "sql",
+        "small projects",
+        "advanced topics",
+        "real-world project",
+        "certification"
+      ],
+      "companies": "Google, Apple, Microsoft, Amazon, Startups.",
+      "positions": "Digital Marketing Specialist, Specialist, Consultant.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn foundational concepts", "Master core tools (e.g., Python, SQL)", "Build small projects"]},
+        {"stage": "🧩 Intermediate", "items": ["Study advanced topics", "Work on a real-world project", "Get a certification"]},
+        {"stage": "🚀 Advanced", "items": ["Specialize in a niche area", "Understand system design and architecture", "Build a complex portfolio"]},
+        {"stage": "🏆 Expert", "items": ["Mentor junior developers", "Lead a team or project", "Contribute to open-source or research"]}
+      ]
+    },
+    "FinTech Specialist": {
+      "about": "Information about what a FinTech Specialist does..",
+      "future": "This field has a strong future outlook..",
+      "why": "It is a high-impact and in-demand role..",
+      "salary": "Average salary: $70K–$130K.",
+      "growth_path": [
+        "Move into management or principal roles",
+        "Start a consultancy"
+      ],
+      "skills": [
+        "foundational concepts",
+        "core tools",
+        "python",
+        "sql",
+        "small projects",
+        "advanced topics",
+        "real-world project",
+        "certification"
+      ],
+      "companies": "Google, Apple, Microsoft, Amazon, Startups.",
+      "positions": "FinTech Specialist, Specialist, Consultant.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn foundational concepts", "Master core tools (e.g., Python, SQL)", "Build small projects"]},
+        {"stage": "🧩 Intermediate", "items": ["Study advanced topics", "Work on a real-world project", "Get a certification"]},
+        {"stage": "🚀 Advanced", "items": ["Specialize in a niche area", "Understand system design and architecture", "Build a complex portfolio"]},
+        {"stage": "🏆 Expert", "items": ["Mentor junior developers", "Lead a team or project", "Contribute to open-source or research"]}
+      ]
+    },
+    "Full Stack Developer": {
+      "about": "Information about what a Full Stack Developer does..",
+      "future": "This field has a strong future outlook..",
+      "why": "It is a high-impact and in-demand role..",
+      "salary": "Average salary: $70K–$130K.",
+      "growth_path": [
+        "Move into management or principal roles",
+        "Start a consultancy"
+      ],
+      "skills": [
+        "foundational concepts",
+        "core tools",
+        "python",
+        "sql",
+        "small projects",
+        "advanced topics",
+        "real-world project",
+        "certification"
+      ],
+      "companies": "Google, Apple, Microsoft, Amazon, Startups.",
+      "positions": "Full Stack Developer, Specialist, Consultant.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn foundational concepts", "Master core tools (e.g., Python, SQL)", "Build small projects"]},
+        {"stage": "🧩 Intermediate", "items": ["Study advanced topics", "Work on a real-world project", "Get a certification"]},
+        {"stage": "🚀 Advanced", "items": ["Specialize in a niche area", "Understand system design and architecture", "Build a complex portfolio"]},
+        {"stage": "🏆 Expert", "items": ["Mentor junior developers", "Lead a team or project", "Contribute to open-source or research"]}
+      ]
+    },
+    "Embedded Systems Engineer": {
+      "about": "Information about what a Embedded Systems Engineer does..",
+      "future": "This field has a strong future outlook..",
+      "why": "It is a high-impact and in-demand role..",
+      "salary": "Average salary: $70K–$130K.",
+      "growth_path": [
+        "Move into management or principal roles",
+        "Start a consultancy"
+      ],
+      "skills": [
+        "foundational concepts",
+        "core tools",
+        "python",
+        "sql",
+        "small projects",
+        "advanced topics",
+        "real-world project",
+        "certification"
+      ],
+      "companies": "Google, Apple, Microsoft, Amazon, Startups.",
+      "positions": "Embedded Systems Engineer, Specialist, Consultant.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn foundational concepts", "Master core tools (e.g., Python, SQL)", "Build small projects"]},
+        {"stage": "🧩 Intermediate", "items": ["Study advanced topics", "Work on a real-world project", "Get a certification"]},
+        {"stage": "🚀 Advanced", "items": ["Specialize in a niche area", "Understand system design and architecture", "Build a complex portfolio"]},
+        {"stage": "🏆 Expert", "items": ["Mentor junior developers", "Lead a team or project", "Contribute to open-source or research"]}
+      ]
+    },
+    "Data Analyst": {
+      "about": "Data Analysts collect, process, and perform statistical analyses of large datasets to discover how data can be used to answer questions and solve problems.",
+      "future": "Extremely high demand as all businesses, from small startups to large corporations, rely on data to make strategic decisions.",
+      "why": "It's the perfect entry point into the data world. You provide the foundation for Data Scientists and AI Engineers.",
+      "salary": "Average salary: $60K–$110K (₹5L–₹15L in India).",
+      "growth_path": [
+        "Move to Data Scientist role",
+        "Become a BI Architect",
+        "Lead an Analytics team"
+      ],
+      "skills": [
+        "excel",
+        "pivot tables",
+        "vlookup",
+        "sql",
+        "basic statistics",
+        "bi tool",
+        "tableau",
+        "power bi",
+        "python",
+        "pandas",
+        "matplotlib",
+        "data cleaning",
+        "eda"
+      ],
+      "companies": "Every company: Deloitte, Amazon, Walmart, TCS, Accenture, Capgemini.",
+      "positions": "Data Analyst, Business Analyst, BI (Business Intelligence) Analyst, SQL Analyst.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Master Excel (Pivot Tables, VLOOKUP)", "Learn SQL (SELECT, JOIN, GROUP BY)", "Understand basic statistics"]},
+        {"stage": "🧩 Intermediate", "items": ["Learn a BI tool (Tableau or Power BI)", "Learn Python (Pandas, Matplotlib)", "Practice data cleaning and EDA"]},
+        {"stage": "🚀 Advanced", "items": ["Build complex dashboards", "Learn A/B testing principles", "Present findings to stakeholders"]},
+        {"stage": "🏆 Expert", "items": ["Advanced statistical analysis", "Data storytelling and presentation", "Mentor junior analysts"]}
+      ]
+    },
+    "Game Developer": {
+      "about": "Game Developers design, program, and test video games for computers, consoles, or mobile devices.",
+      "future": "The gaming industry is larger than the movie and music industries combined, with consistent growth in mobile, VR, and AR.",
+      "why": "A perfect blend of creative storytelling and technical programming challenges.",
+      "salary": "Average salary: $70K–$130K (₹4L–₹20L in India).",
+      "growth_path": [
+        "Lead Game Developer",
+        "Technical Director",
+        "Start an indie game studio"
+      ],
+      "skills": [
+        "c++",
+        "c#",
+        "2d/3d math",
+        "vectors",
+        "matrices",
+        "game engine",
+        "unity",
+        "unreal",
+        "game physics",
+        "game logic",
+        "object-oriented programming (oop)"
+      ],
+      "companies": "Electronic Arts (EA), Ubisoft, Rockstar Games, Tencent, Nintendo, Zynga.",
+      "positions": "Gameplay Programmer, Engine Programmer, Graphics Programmer, Game Designer.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn C++ (for Unreal) or C# (for Unity)", "Understand 2D/3D math (vectors, matrices)", "Choose a game engine (Unity or Unreal)"]},
+        {"stage": "🧩 Intermediate", "items": ["Build small 2D games (e.g., Pong, Flappy Bird)", "Learn game physics and logic", "Understand object-oriented programming (OOP) deeply"]},
+        {"stage": "🚀 Advanced", "items": ["Build a complete 3D game", "Learn about shaders and rendering pipelines", "Understand multiplayer networking (Netcode)"]},
+        {"stage": "🏆 Expert", "items": ["Optimize game performance (memory, CPU, GPU)", "Specialize in AI, physics, or graphics", "Contribute to a large-scale project"]}
+      ]
+    },
+    "Network Engineer": {
+      "about": "Network Engineers design, implement, and manage the computer networks (LAN, WAN, cloud) that all software and data run on.",
+      "future": "Essential role for all tech-enabled companies, especially with the rise of cloud computing, 5G, and IoT.",
+      "why": "You are the digital plumber that keeps all information flowing. It's a critical, high-demand infrastructure role.",
+      "salary": "Average salary: $80K–$140K (₹6L–₹18L in India).",
+      "growth_path": [
+        "Network Architect",
+        "Cloud Architect",
+        "Head of IT Infrastructure"
+      ],
+      "skills": [
+        "networking fundamentals",
+        "osi model",
+        "tcp/ip",
+        "basic hardware",
+        "routers",
+        "switches",
+        "firewalls",
+        "comptia network+",
+        "cisco ccna",
+        "routing protocols",
+        "ospf",
+        "bgp",
+        "simulation tools",
+        "packet tracer",
+        "gns3"
+      ],
+      "companies": "Cisco, Juniper Networks, AT&T, Verizon, AWS, Google Cloud, all large enterprises.",
+      "positions": "Network Engineer, Network Administrator, Cloud Network Engineer, Solutions Architect.",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn networking fundamentals (OSI model, TCP/IP)", "Understand basic hardware (routers, switches, firewalls)", "Get CompTIA Network+ certified"]},
+        {"stage": "🧩 Intermediate", "items": ["Get Cisco CCNA certified", "Learn routing protocols (OSPF, BGP)", "Practice with simulation tools (Packet Tracer, GNS3)"]},
+        {"stage": "🚀 Advanced", "items": ["Learn about VPNs and network security", "Understand cloud networking (AWS VPC, Azure VNet)", "Learn network automation (Python, Ansible)"]},
+        {"stage": "🏆 Expert", "items": ["Get CCNP or CCIE certified", "Design complex, scalable network architectures", "Specialize in security or voice (VoIP)"]}
+      ]
+    },
+    "QA Engineer": {
+      "about": "A Quality Assurance (QA) Engineer finds and reports bugs and flaws in software. They design and run tests to ensure the product meets quality standards.",
+      "future": "Stable and crucial role. As software becomes more complex, the need for dedicated quality assurance, especially automation, grows.",
+      "why": "You get to break things for a living. It's a fantastic role for detail-oriented people who love problem-solving.",
+      "salary": "Average salary: $60K–$115K (₹4L–₹12L in India).",
+      "growth_path": [
+        "QA Lead or Manager",
+        "Test Architect",
+        "Move into DevOps or Product Management"
+      ],
+      "skills": [
+        "software testing life cycle (stlc)",
+        "types of testing",
+        "functional",
+        "regression",
+        "smoke",
+        "manual testing",
+        "bug reports",
+        "automation tool",
+        "selenium",
+        "scripting language",
+        "python",
+        "java",
+        "test scripts"
+      ],
+      "companies": "Microsoft, Google, Apple, Salesforce, Adobe, Infosys, Wipro.",
+      "positions": "QA Analyst, QA Engineer, Automation Engineer, SDET (Software Developer in Test).",
+      "roadmap": [
+        {"stage": "👶 Beginner", "items": ["Learn software testing life cycle (STLC)", "Understand types of testing (functional, regression, smoke)", "Practice manual testing and writing bug reports"]},
+        {"stage": "🧩 Intermediate", "items": ["Learn an automation tool (Selenium)", "Learn a scripting language (Python or Java)", "Write basic test scripts"]},
+        {"stage": "🚀 Advanced", "items": ["Build a complete automation framework", "Learn API testing (Postman, REST Assured)", "Understand CI/CD and integrate tests (Jenkins, GitLab)"]},
+        {"stage": "🏆 Expert", "items": ["Performance testing (JMeter, LoadRunner)", "Security testing basics", "Become an SDET (writing code to test code)"]}
+      ]
+    },
+    "Systems Administrator": {
+    "about": "A Systems Administrator (SysAdmin) is responsible for the setup, maintenance, and reliability of server systems and IT infrastructure.",
+    "future": "The role is evolving from traditional on-premise servers to managing cloud infrastructure (a Cloud SysAdmin or SRE).",
+    "why": "You are the keeper of the keys for all company technology. It's a role with immense responsibility and broad knowledge.",
+    "salary": "Average salary: $60K–$110K (₹4L–$10L in India).",
+    "growth_path": [
+      "DevOps Engineer",
+      "Site Reliability Engineer (SRE)",
+      "IT Manager"
+    ],
+    "skills": [
+      "os",
+      "windows server",
+      "linux",
+      "computer hardware",
+      "basic networking",
+      "user management",
+      "active directory",
+      "scripting",
+      "powershell",
+      "bash",
+      "virtualization",
+      "vmware",
+      "hyper-v",
+      "backups",
+      "disaster recovery"
+    ],
+    "companies": "All companies with an IT department: IBM, Dell, HP, hospitals, universities, banks.",
+    "positions": "Systems Administrator, IT Support Specialist, Server Administrator, Linux Administrator.",
+    "roadmap": [
+      {"stage": "👶 Beginner", "items": ["Master an OS (Windows Server or Linux)", "Learn about computer hardware and peripherals", "Understand basic networking and user management (Active Directory)"]},
+      {"stage": "🧩 Intermediate", "items": ["Learn scripting (PowerShell for Windows, Bash for Linux)", "Understand virtualization (VMware, Hyper-V)", "Manage backups and disaster recovery"]},
+      {"stage": "🚀 Advanced", "items": ["Learn cloud platforms (AWS EC2, Azure VMs)", "Understand containerization (Docker)", "Manage database servers (SQL Server, MySQL)"]},
+      {"stage": "🏆 Expert", "items": ["Automate everything (Ansible, Terraform)", "Deep knowledge of security and patching", "Manage hybrid cloud environments"]}
+    ]
+  }
+  }
